@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"mdk_project\startup_stm32f103xb.o"
+"mdk_project\main.o"
+"mdk_project\gpio.o"
+"mdk_project\usart.o"
+"mdk_project\stm32f1xx_it.o"
+"mdk_project\stm32f1xx_hal_msp.o"
+"mdk_project\stm32f1xx_hal_gpio_ex.o"
+"mdk_project\stm32f1xx_hal_tim.o"
+"mdk_project\stm32f1xx_hal_tim_ex.o"
+"mdk_project\stm32f1xx_hal_uart.o"
+"mdk_project\stm32f1xx_hal.o"
+"mdk_project\stm32f1xx_hal_rcc.o"
+"mdk_project\stm32f1xx_hal_rcc_ex.o"
+"mdk_project\stm32f1xx_hal_gpio.o"
+"mdk_project\stm32f1xx_hal_dma.o"
+"mdk_project\stm32f1xx_hal_cortex.o"
+"mdk_project\stm32f1xx_hal_pwr.o"
+"mdk_project\stm32f1xx_hal_flash.o"
+"mdk_project\stm32f1xx_hal_flash_ex.o"
+"mdk_project\stm32f1xx_hal_exti.o"
+"mdk_project\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "MDK_PROJECT\MDK_PROJECT.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "MDK_PROJECT.map" -o MDK_PROJECT\MDK_PROJECT.axf
